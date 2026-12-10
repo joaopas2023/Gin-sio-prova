@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ginásio MegaFit</title>
+        <style>
+            header, nav, section, article, aside, footer{
+                padding: 10px;
+                margin:10px 0;
+                border: 1px solid #ccc;
+
+            }
+        </style>
+        </head>
+        <body>
+            <header>
+                <h1>Ginásio Megafit</h1>
+                <p>Bem-vindo ao nosso ginásio!</p>
+                     <nav aria-label="Menu de navegação"> 
+                        <ul>
+                            <li><a href="início.html">Início</a></li>
+                            <li><a href="sobre.html">Sobre Nós</a></li>
+                            <li><a href="contactos.html">Contactos</a></li>
+                        </ul>
+                     </nav>
+                <img src="logo mega fit.png" alt="logótipo ginásio" width="200" height="200"> <br>
+                <video src="video ginasio.mp4" controls width="300" height="200"></video>
+            </header>
+            <main>
+                <section id="Serviços">
+                    <h2>Secção Principal</h2>
+                    <article>
+                    <h3>Serviços</h3>
+                    <p>O nosso ginásio fornece todos os serviços para melhorares a tua performance!</p>
+                    <ul>
+                        <li>Musculação</li>
+                        <li>Cycling</li>
+                        <li>Treino híbrido</li>
+                        <li>Pilates</li>
+                    </ul>
+                </article>
+                <article>
+                    <h4>Horário de Aulas</h4>
+                    <p>O espaço de musculação e cardio está disponível de segunda a sábado das 7h às 21h.</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Aulas</th>
+                                <th>Dia</th>
+                                <th>Hora</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Cycling</td>
+                                <td>Segunda e Quarta</td>
+                                <td>19:00-20:00</td>
+                            </tr>
+                            <tr>
+                                <td>Treino híbrido</td>
+                                <td>Terça e Quinta</td>
+                                <td>19:00-20:00</td>
+                            </tr>
+                            <tr>
+                                <td>Pilates</td>
+                                <td>Sexta e Sábado</td>
+                                <td>19:00-20:00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+                <article>
+                    <h5>Formulário para primeira aula grátis</h5>
+                    <p>Preencha o formulário para agendar a sua primeira aula grátis!</p>
+                    <form>
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required><br><br>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required><br><br>
+
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" name="senha" required><br><br>
+
+                        <label for="date">Data de Nascimento</label>
+                        <input type="date" id="data-nascimento" name="Data-nascimento" required><br><br>
+
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" cols="500" required placeholder="Escreva aqui a sua mensagem"></textarea><br><br>
+
+                        <label for="options">Opções</label>
+                        <select id="options" name="options" required>
+                            <option value="Segunda-feira">Segunda-Feira</option>
+                            <option value="Terça-feira">Terça-Feira</option>
+                            <option value="Quarta-feira">Quarta-feira</option>
+                            <option value="Quinta-feira">Quinta-feira</option>
+                            <option value="Sexta-feira">Sexta-feira</option>
+                        </select>
+                        <input type="submit" value="Inscrever-se">
+                    </form>
+                </article>
+                </section>
+                <aside>
+                    <h6>Seguro de Saúde</h6>
+                    <p>O nosso ginásio oferece o seguro de saúde a todos os membros do ginásio.</p>
+                </aside>
+                <footer>
+                    <p>Endereço: Rua do Ginásio, 123-Porto</p>
+                    <p>Telefone:912345678</p>
+                    <p>Email:ginasiomegafit@gmail.com</p>
+                </footer>
+            </main>
+
+        </body>
